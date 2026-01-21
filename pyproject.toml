@@ -1,0 +1,15 @@
+[project]
+name = "ai-employee"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+dependencies = [
+  "google-api-python-client",
+  "google-auth",
+  "google-auth-oauthlib",
+  "playwright",
+  "watchdog",
+  "python-dotenv",
+  "rich",
+  "requests"
+]
