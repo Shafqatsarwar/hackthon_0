@@ -90,8 +90,8 @@ def setup_directories():
         "Done",
         "Logs",
         "Plans",
-        "Vault",  # Main vault directory
-        "Skills",
+        "Vault",
+        "skills",
         "Agents",
         "ChatHistory"
     ]
